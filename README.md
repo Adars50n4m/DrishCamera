@@ -2,7 +2,7 @@
 
 A complete camera screen for SwiftUI apps. Add one view and get photo, video, several lenses recording at once, manual controls and a gallery.
 
-- iOS 17 or later, Swift 6
+- iOS 17 or later, Swift 6, Xcode 26 or later
 - No third-party dependencies
 - MIT license
 

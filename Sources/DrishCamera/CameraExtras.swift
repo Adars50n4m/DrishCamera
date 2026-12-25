@@ -41,6 +41,7 @@ extension DrishCameraWorker {
         let video = videoRequest != nil
         caps.videoHDR = video && device.activeFormat.isVideoHDRSupported
         caps.night = device.isLowLightBoostSupported
+        #if compiler(>=6.4)   // the iOS 27 SDK (Xcode 27); older Xcodes build without it
         if #available(iOS 27.0, *), let connection = videoDataOutput?.connection(with: .video),
            connection.isLowLightVideoNoiseReductionSupported {
             caps.night = true
@@ -48,6 +49,7 @@ extension DrishCameraWorker {
                 connection.automaticallyEnablesLowLightVideoNoiseReduction = night
             }
         }
+        #endif
         guard apply, (try? device.lockForConfiguration()) != nil else { return caps }
         // Only what really changes is written: each of these restarts the stream
         // (PHOTO ⇄ VIDEO used to flip the HDR switch every time).

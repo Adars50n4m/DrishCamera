@@ -1,0 +1,452 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3167BF4A29C1C10FB9F1AC86 /* CameraFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59A862926573A11FBF56A5D8 /* CameraFlowTests.swift */; };
+		B009D6B63B17EEBA201F2A1F /* DrishCamera in Frameworks */ = {isa = PBXBuildFile; productRef = BDB7B021CC0B635E225FAFD6 /* DrishCamera */; };
+		F8D67031BA48ED92B0A9D341 /* DemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB941045B984B4DE07A1FD06 /* DemoApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		05C2909746AE1FA872A36C56 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CDEB74141EC87422A81B70A1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 074124F67CF924595A63F68E;
+			remoteInfo = DrishCameraDemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		59A862926573A11FBF56A5D8 /* CameraFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraFlowTests.swift; sourceTree = "<group>"; };
+		6869572472BC74E0EC1C360C /* DrishCameraDemoUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = DrishCameraDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6F7566C2241CE802E98C79F7 /* DrishCamera */ = {isa = PBXFileReference; lastKnownFileType = folder; name = DrishCamera; path = ..; sourceTree = SOURCE_ROOT; };
+		8296A2E380C846108204E01E /* DrishCameraDemo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DrishCameraDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB941045B984B4DE07A1FD06 /* DemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8EE3D9E253D74BF6CDDF14A3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B009D6B63B17EEBA201F2A1F /* DrishCamera in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		155434C85F90D9DE308361E8 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				BB941045B984B4DE07A1FD06 /* DemoApp.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		21AB227D53A5B297E50E5636 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				59A862926573A11FBF56A5D8 /* CameraFlowTests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		7357D5BE4856BF0B42675561 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8296A2E380C846108204E01E /* DrishCameraDemo.app */,
+				6869572472BC74E0EC1C360C /* DrishCameraDemoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88471F686BBB0ABF72B5243E /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				6F7566C2241CE802E98C79F7 /* DrishCamera */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		F60B5DCD2FCDCF39875D1E1D = {
+			isa = PBXGroup;
+			children = (
+				88471F686BBB0ABF72B5243E /* Packages */,
+				155434C85F90D9DE308361E8 /* Sources */,
+				21AB227D53A5B297E50E5636 /* UITests */,
+				7357D5BE4856BF0B42675561 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		074124F67CF924595A63F68E /* DrishCameraDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C1ECAD91E7C2BFAAD1A0AA1 /* Build configuration list for PBXNativeTarget "DrishCameraDemo" */;
+			buildPhases = (
+				7AACBE9DE2F7CD5425FE8D42 /* Sources */,
+				8EE3D9E253D74BF6CDDF14A3 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DrishCameraDemo;
+			packageProductDependencies = (
+				BDB7B021CC0B635E225FAFD6 /* DrishCamera */,
+			);
+			productName = DrishCameraDemo;
+			productReference = 8296A2E380C846108204E01E /* DrishCameraDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		36264482B8D1762B383BBB79 /* DrishCameraDemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 10784209E4E90C5A84BC3FE7 /* Build configuration list for PBXNativeTarget "DrishCameraDemoUITests" */;
+			buildPhases = (
+				1466D70D11F323E9B24610DF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6E7653D2D5AF4AE49E4994D8 /* PBXTargetDependency */,
+			);
+			name = DrishCameraDemoUITests;
+			packageProductDependencies = (
+			);
+			productName = DrishCameraDemoUITests;
+			productReference = 6869572472BC74E0EC1C360C /* DrishCameraDemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CDEB74141EC87422A81B70A1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					074124F67CF924595A63F68E = {
+						ProvisioningStyle = Automatic;
+					};
+					36264482B8D1762B383BBB79 = {
+						TestTargetID = 074124F67CF924595A63F68E;
+					};
+				};
+			};
+			buildConfigurationList = E81957B59B93D868D010773D /* Build configuration list for PBXProject "DrishCameraDemo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F60B5DCD2FCDCF39875D1E1D;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4BA9A242F40FC0111B50C651 /* XCLocalSwiftPackageReference ".." */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				074124F67CF924595A63F68E /* DrishCameraDemo */,
+				36264482B8D1762B383BBB79 /* DrishCameraDemoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1466D70D11F323E9B24610DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3167BF4A29C1C10FB9F1AC86 /* CameraFlowTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7AACBE9DE2F7CD5425FE8D42 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F8D67031BA48ED92B0A9D341 /* DemoApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6E7653D2D5AF4AE49E4994D8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 074124F67CF924595A63F68E /* DrishCameraDemo */;
+			targetProxy = 05C2909746AE1FA872A36C56 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		05EC29BB423E9F726CBF83CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Drish Demo";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The demo uses the camera to take photos and record videos.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The demo records sound with your videos.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "The demo saves the photos and videos you take.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "The demo shows your photos and videos in its gallery.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.DrishCameraDemo;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		14EDB4CA77C12D2784DD2E7A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1C5F71802129B8BDD8572A71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Drish Demo";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The demo uses the camera to take photos and record videos.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The demo records sound with your videos.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "The demo saves the photos and videos you take.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "The demo shows your photos and videos in its gallery.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.DrishCameraDemo;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		47D04EE86D9E63E2CB0EDE75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.DrishCameraDemoUITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DrishCameraDemo;
+			};
+			name = Release;
+		};
+		88B9F0919787CD2EBC3D5BBE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.DrishCameraDemoUITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DrishCameraDemo;
+			};
+			name = Debug;
+		};
+		C4589CCEC34BC3E64670B994 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		10784209E4E90C5A84BC3FE7 /* Build configuration list for PBXNativeTarget "DrishCameraDemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88B9F0919787CD2EBC3D5BBE /* Debug */,
+				47D04EE86D9E63E2CB0EDE75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4C1ECAD91E7C2BFAAD1A0AA1 /* Build configuration list for PBXNativeTarget "DrishCameraDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C5F71802129B8BDD8572A71 /* Debug */,
+				05EC29BB423E9F726CBF83CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E81957B59B93D868D010773D /* Build configuration list for PBXProject "DrishCameraDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				14EDB4CA77C12D2784DD2E7A /* Debug */,
+				C4589CCEC34BC3E64670B994 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		4BA9A242F40FC0111B50C651 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BDB7B021CC0B635E225FAFD6 /* DrishCamera */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DrishCamera;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CDEB74141EC87422A81B70A1 /* Project object */;
+}

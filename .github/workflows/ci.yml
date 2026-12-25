@@ -1,0 +1,21 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - name: Logic tests
+        run: swift test
+      - name: Build the demo
+        run: >
+          xcodebuild build
+          -project Example/DrishCameraDemo.xcodeproj
+          -scheme DrishCameraDemo
+          -destination 'generic/platform=iOS Simulator'
+          CODE_SIGNING_ALLOWED=NO
